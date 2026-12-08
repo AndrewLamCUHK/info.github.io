@@ -4,6 +4,9 @@ title: "Talks"
 permalink: /talks/
 author_profile: true
 ---
+<b>How Weibo Reply Networks Reoriented Around Taiwan’s 2024 Election</b><br>
+Complex networks 2026<br>
+University of Granada, Granada, December, 2026<br>
 
 <b>How External Political Events Reshape the Interaction Structure of Online Political Discussions</b><br>
 The Third Computational Political Science Forum<br>
