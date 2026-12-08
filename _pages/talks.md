@@ -7,7 +7,7 @@ author_profile: true
 
 <b>Thankless Task: Social Critique and Unequal Recognition In Korean Hip-Hop (Upcoming)</b><br>
 XXI ISA World Congress of Sociology<br>
-Chonnam National University, Gwangju, Korea, July 2026<br>
+Chonnam National University, Gwangju, Korea, July 2027<br>
 
 <b>How Weibo Reply Networks Reoriented Around Taiwan’s 2024 Election</b><br>
 Complex networks 2026<br>
