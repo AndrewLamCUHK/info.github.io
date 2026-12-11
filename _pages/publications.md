@@ -35,7 +35,7 @@ Yujie Li and <b>Kuo Lin</b><br>
 <b>Kuo Lin\*</b>, Xiangcheng Meng\*, and Yujie Li†<br>
 
 
-<b>Two Paradigms for LLM-Based Public Opinion Imputation: Internal Conditioning and External Matching</b><br>
+<b>Two Paradigms for LLM-Based Public Opinion Imputation: Internal Conditioning and External Matching [arXiv Link](https://arxiv.org/abs/2612.16281)</b><br>
 <b>Kuo Lin</b>, Tangying Chen and Yujie Li†<br>
 
 
